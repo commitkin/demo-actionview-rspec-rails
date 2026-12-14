@@ -1,0 +1,5 @@
+# Action View and rspec-rails
+
+[Commitkin](https://www.commitkin.com) demo for Rails and rspec-rails maintainers. This repository supplies the Action View gem for an independent replay of [rails/rails#58509](https://github.com/rails/rails/pull/58509). The [consumer](https://github.com/commitkin/demo-rspec-rails-actionview) runs one existing view spec from [rspec-rails#2915](https://github.com/rspec/rspec-rails/pull/2915).
+
+The default branch contains the gemspec, packaged files, license and sibling RAILS_VERSION from [3e46bf2f1064](https://github.com/rails/rails/commit/3e46bf2f10645bd83770b4fadf327757064d2df2). The proposal applies the sole file change in [fd5ffed45bb2](https://github.com/rails/rails/commit/fd5ffed45bb2b1e4cab5e39910e07d851e90deb1). Both builds retain the original development version 8.2.0.alpha. From actionview/, run `gem build actionview.gemspec` to build each archive. This demo covers a development snapshot and makes no claim about released Rails versions or upstream endorsement.
